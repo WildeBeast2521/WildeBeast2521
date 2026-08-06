@@ -1,4 +1,4 @@
-[![WildeBeast2521](https://readme-typing-svg.demolab.com/?lines=Hi!+I'm+WildeBeast2521.;Nothing+noticeable+right+now.;Move+along.)](https://git.io/typing-svg)
+[![WildeBeast2521](https://readme-typing-svg.demolab.com/?lines=Hi!+I'm+WildeBeast2521.;Nothing+noticeable+right+now.)](https://git.io/typing-svg)
 
 <!--
 **WildeBeast2521/WildeBeast2521** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
