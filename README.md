@@ -1,16 +1,17 @@
-\<div align="center"\>
+<div align="center">
 
-\<img src="https://capsule-render.vercel.app/api?type=waving\&color=0:0f2027,50:203a43,100:2c5364\&height=180\&section=header\&text=WildeBeast2521\&fontSize=44\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38" alt="WildeBeast2521" width="100%" /\>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=WildeBeast2521&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="WildeBeast2521" width="100%" />
 
-[Typing SVG](https://github.com/WildeBeast2521)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=560&lines=Android+%2B+Kotlin+tinkerer;Self-hosting+and+home+lab+networking;Plain-text+accounting+with+Beancount)](https://github.com/WildeBeast2521)
 
-Profile views [Followers](https://github.com/WildeBeast2521?tab=followers)
+![Profile views](https://komarev.com/ghpvc/?username=WildeBeast2521&style=flat-square&color=2c5364&label=profile+views)
+[![Followers](https://img.shields.io/github/followers/WildeBeast2521?style=flat-square&logo=github&label=followers)](https://github.com/WildeBeast2521?tab=followers)
 
-\</div\>
+</div>
 
 ## About
 
-I build small, practical tools: Android apps, desktop tray utilities, and ledger tooling. I also run a multi-node home lab.
+I build small, practical tools: Android apps, desktop tray utilities, and ledger tooling. I also run a multi-node home lab and write up how it works.
 
 - Working on: an offline-first Android training tracker ([Kalimory](https://github.com/WildeBeast2521/kalimory)) and plain-text accounting on Android ([Beanbook](https://github.com/pintofi/beanbook))
 - Interested in: dual-stack networking, CGNAT workarounds, network segmentation, containers
@@ -18,22 +19,63 @@ I build small, practical tools: Android apps, desktop tray utilities, and ledger
 
 ## Tech stack
 
-Kotlin Android Jetpack Compose Python TypeScript Next.js C++ PowerShell Shell Docker Linux Git
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ## Featured projects
 
-\<table\> \<tr\> \<td width="50%"\> \<a href="https://github.com/WildeBeast2521/kalimory"\> \<img src="https://github-readme-stats.vercel.app/api/pin/?username=WildeBeast2521\&repo=kalimory\&theme=tokyonight\&hide\_border=true" alt="kalimory" /\> \</a\> \</td\> \<td width="50%"\> \<a href="https://github.com/WildeBeast2521/homelab-portfolio"\> \<img src="https://github-readme-stats.vercel.app/api/pin/?username=WildeBeast2521\&repo=homelab-portfolio\&theme=tokyonight\&hide\_border=true" alt="homelab-portfolio" /\> \</a\> \</td\> \</tr\> \<tr\> \<td width="50%"\> \<a href="https://github.com/WildeBeast2521/beancount-zakat"\> \<img src="https://github-readme-stats.vercel.app/api/pin/?username=WildeBeast2521\&repo=beancount-zakat\&theme=tokyonight\&hide\_border=true" alt="beancount-zakat" /\> \</a\> \</td\> \<td width="50%"\> \<a href="https://github.com/pintofi/beanbook"\> \<img src="https://github-readme-stats.vercel.app/api/pin/?username=pintofi\&repo=beanbook\&theme=tokyonight\&hide\_border=true" alt="beanbook" /\> \</a\> \</td\> \</tr\> \</table\>
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/WildeBeast2521/kalimory">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=WildeBeast2521&repo=kalimory&theme=tokyonight&hide_border=true" alt="kalimory" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/WildeBeast2521/homelab-portfolio">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=WildeBeast2521&repo=homelab-portfolio&theme=tokyonight&hide_border=true" alt="homelab-portfolio" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/WildeBeast2521/beancount-zakat">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=WildeBeast2521&repo=beancount-zakat&theme=tokyonight&hide_border=true" alt="beancount-zakat" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/pintofi/beanbook">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=pintofi&repo=beanbook&theme=tokyonight&hide_border=true" alt="beanbook" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ## GitHub stats
 
-\<div align="center"\>
+<div align="center">
 
-\<img height="170" src="https://github-readme-stats.vercel.app/api?username=WildeBeast2521\&show\_icons=true\&theme=tokyonight\&hide\_border=true\&count\_private=true" alt="GitHub stats" /\> \<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WildeBeast2521\&layout=compact\&theme=tokyonight\&hide\_border=true\&langs\_count=8" alt="Top languages" /\>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=WildeBeast2521&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WildeBeast2521&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 
-\<img src="https://streak-stats.demolab.com/?user=WildeBeast2521\&theme=tokyonight\&hide\_border=true" alt="Contribution streak" /\>
+<img src="https://streak-stats.demolab.com/?user=WildeBeast2521&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 
-\</div\>
+</div>
 
 ## Contribution graph
 
-\<picture\> \<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WildeBeast2521/WildeBeast2521/output/github-contribution-grid-snake-dark.svg" /\> \<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WildeBeast2521/WildeBeast2521/output/github-contribution-grid-snake.svg" /\> \<img alt="Contribution snake" src="https://raw.githubusercontent.com/WildeBeast2521/WildeBeast2521/output/github-contribution-grid-snake.svg" /\> \</picture\>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WildeBeast2521/WildeBeast2521/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WildeBeast2521/WildeBeast2521/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/WildeBeast2521/WildeBeast2521/output/github-contribution-grid-snake.svg" />
+</picture>
