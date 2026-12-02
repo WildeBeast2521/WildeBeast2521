@@ -34,39 +34,19 @@ I build small, practical tools: Android apps, desktop tray utilities, and ledger
 
 ## Featured projects
 
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/WildeBeast2521/kalimory">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=WildeBeast2521&repo=kalimory&theme=tokyonight&hide_border=true" alt="kalimory" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/WildeBeast2521/homelab-portfolio">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=WildeBeast2521&repo=homelab-portfolio&theme=tokyonight&hide_border=true" alt="homelab-portfolio" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/WildeBeast2521/beancount-zakat">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=WildeBeast2521&repo=beancount-zakat&theme=tokyonight&hide_border=true" alt="beancount-zakat" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/pintofi/beanbook">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=pintofi&repo=beanbook&theme=tokyonight&hide_border=true" alt="beanbook" />
-      </a>
-    </td>
-  </tr>
-</table>
+| Project | What it is | |
+| --- | --- | --- |
+| [**kalimory**](https://github.com/WildeBeast2521/kalimory) | Offline-first calisthenics training tracker for Android. | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square) ![stars](https://img.shields.io/github/stars/WildeBeast2521/kalimory?style=flat-square&logo=github) |
+| [**beanbook**](https://github.com/pintofi/beanbook) | Plain-text accounting for Beancount on Android, running the real Beancount and Fava on the phone. | ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square) ![stars](https://img.shields.io/github/stars/pintofi/beanbook?style=flat-square&logo=github) |
+| [**homelab-portfolio**](https://github.com/WildeBeast2521/homelab-portfolio) | A documented multi-node home lab: dual-stack networking, CGNAT mitigation, segmentation, containers, hybrid cloud. | ![Home_lab](https://img.shields.io/badge/Home_lab-2c5364?style=flat-square) ![stars](https://img.shields.io/github/stars/WildeBeast2521/homelab-portfolio?style=flat-square&logo=github) |
+| [**beancount-zakat**](https://github.com/WildeBeast2521/beancount-zakat) | Zakat calculation for Beancount ledgers, with a Fava dashboard and a CLI. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square) ![stars](https://img.shields.io/github/stars/WildeBeast2521/beancount-zakat?style=flat-square&logo=github) |
 
 ## GitHub stats
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=WildeBeast2521&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WildeBeast2521&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+<img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=WildeBeast2521&theme=tokyonight" alt="GitHub stats" />
+<img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=WildeBeast2521&theme=tokyonight" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com/?user=WildeBeast2521&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 
