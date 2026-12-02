@@ -11,7 +11,7 @@
 
 ## About
 
-I build small, practical tools: Android apps, desktop tray utilities, and ledger tooling. I also run a multi-node home lab and write up how it works.
+I build small, practical tools: Android apps, desktop tray utilities, and ledger tooling. I also run a multi-node home lab.
 
 - Working on: an offline-first Android training tracker ([Kalimory](https://github.com/WildeBeast2521/kalimory)) and plain-text accounting on Android ([Beanbook](https://github.com/pintofi/beanbook))
 - Interested in: dual-stack networking, CGNAT workarounds, network segmentation, containers
